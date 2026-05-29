@@ -1,0 +1,5 @@
+node_modules/
+/build/
+/target/
+/src/parser.c
+/src/tree_sitter/parser.h
